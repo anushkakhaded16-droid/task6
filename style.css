@@ -1,0 +1,15 @@
+.card {
+    width: 250px;
+    border: 1px solid gray;
+    padding: 15px;
+    text-align: center;
+    margin: auto;
+}
+
+.card img {
+    width: 100%;
+}
+
+button {
+    padding: 10px 20px;
+}
